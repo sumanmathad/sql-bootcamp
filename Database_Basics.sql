@@ -1,1 +1,72 @@
-show databases;
+-- this is a comment
+-- use ctrl + / to select multiple lines and convert to comments. 
+
+-- show list of databases 
+SHOW databases;
+
+-- The general command for creating a database:
+CREATE DATABASE store;
+
+-- Use a database. 
+USE store;
+
+-- show the database that is currently selected or we are present in. 
+SELECT Database();
+
+-- To drop (delete) a database:
+DROP database store;
+
+
+-- create a pet_store database and create tables for pets
+CREATE DATABASE pet_store;
+USE pet_Store;
+SELECT database();
+
+CREATE TABLE cats (name VARCHAR(10), age int);
+CREATE TABLE dogs(name varchar(10), breed VARCHAR(10), age int);
+
+-- verify whether the tables are created. 
+SHOW TABLES;
+SHOW COLUMNS FROM CATS;
+DESCRIBE CATS;
+DESC cats;
+
+-- Dropping tables
+DROP TABLE cats;
+DESC cats;
+DESC dogs; 
+
+
+-- --  -- Inserting data into tables -- --  --
+INSERT INTO cats (name,age) VALUES ('Billy', 4);
+INSERT INTO cats (age,name) VALUES(5, "Jazz");
+
+SELECT * FROM cats;
+
+INSERT INTO cats (name,age) VALUES ('Sam',3), ('Hairy',6),('Lizzy',9);
+SELECT * FROM cats;
+
+-- --  -- Inserting data into tables including NOT NULL Types -- --  --
+SELECT database();
+SHOW TABLES;
+
+CREATE table cats1 (name varchar(10) NOT NULL, age int not null);
+DESC cats1;
+
+insert into cats1 (name) VALUES('Hizzy');
+insert into cats1 (name,age) VALUES('Hizzy',19);
+
+SELECT * FROM cats1;
+
+
+
+
+
+
+
+
+
+
+
+
+
