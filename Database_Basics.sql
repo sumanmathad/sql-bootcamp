@@ -59,6 +59,16 @@ insert into cats1 (name,age) VALUES('Hizzy',19);
 SELECT * FROM cats1;
 
 
+-- --  -- Inserting data into tables including default Types -- --  --
+
+show databases;
+select database();
+show tables;
+DESC CATS1;
+CREATE TABLE cats2 (name varchar(10) NOT NULL DEFAULT 'TBU' ,age INT) ;
+DESC CATS2;
+insert into cats2 (age) VALUES (11);
+SELECT * FROM Cats2;
 
 
 
