@@ -70,6 +70,18 @@ DESC CATS2;
 insert into cats2 (age) VALUES (11);
 SELECT * FROM Cats2;
 
+-- --  -- Inserting data into tables including Primary keys -- --  --
+select database();
+show tables;
+
+create table cats3 (cat_id INT NOT NULL PRIMARY KEY, name varchar(10), age INT);
+desc cats3;
+
+insert into cats3(cat_id,name,age) values(1,'hairy',10);
+select * from cats3;
+insert into cats3(cat_id,name,age) values(1,'hairy',10);
+
+
 
 
 
